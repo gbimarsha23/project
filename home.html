@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>PowerFit Pro Gym</title>
+<link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+<nav>
+<b>PowerFit Pro</b>
+<div>
+<a href="#" onclick="show('plans')">Plans</a>
+<a href="#" onclick="show('workout')">Workout</a>
+<a href="#" onclick="show('bmi')">BMI</a>
+<a href="#" onclick="show('progress')">Progress</a>
+<a href="profile.html" onclick="show('Profile')">Profile</a>
+</div>
+</nav>
+
+<!-- HOME -->
+
+<div id="home" class="section active">
+<h1>Welcome to PowerFit Pro Gym</h1>
+<p>Train Hard • Stay Strong</p>
+</div>
+
+<!-- PLANS -->
+
+<div id="plans" class="section">
+
+<h2>Membership Plans</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Basic</h3>
+<p>$20</p>
+<button onclick="buy('Basic',20)">Join</button>
+</div>
+
+<div class="card">
+<h3>Standard</h3>
+<p>$40</p>
+<button onclick="buy('Standard',40)">Join</button>
+</div>
+
+<div class="card">
+<h3>Premium</h3>
+<p>$60</p>
+<button onclick="buy('Premium',60)">Join</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- WORKOUT -->
+
+<div id="workout" class="section">
+
+<h2>Workout Programs</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Chest</h3>
+<p>Bench Press</p>
+</div>
+
+<div class="card">
+<h3>Leg</h3>
+<p>Squat</p>
+</div>
+
+<div class="card">
+<h3>Back</h3>
+<p>Deadlift</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- BMI -->
+
+<div id="bmi" class="section">
+
+<h2>BMI Calculator</h2>
+
+<input id="h" placeholder="Height cm"><br><br>
+<input id="w" placeholder="Weight kg"><br><br>
+
+<button onclick="calcBMI()">Calculate</button>
+
+<p id="bmiResult"></p>
+
+</div>
+
+<!-- PROGRESS -->
+
+<div id="progress" class="section">
+
+<h2>Workout Progress</h2>
+
+<div class="progressBar">
+
+<div id="progressFill" class="progressFill"></div>
+
+</div>
+
+<br>
+
+<button onclick="updateProgress()">Complete Workout</button>
+
+</div>
+
+<!-- Profile -->
+
+<div id="dashboard" class="section">
+
+<h2>Login</h2>
+
+<input id="user" placeholder="Username"><br><br>
+<input id="pass" type="password" placeholder="Password"><br><br>
+
+<button onclick="register()">Register</button>
+<button onclick="login()">Login</button>
+
+<p id="welcome"></p>
+
+</div>
+
+<!-- CHATBOT -->
+
+<div class="chatbot">
+
+<button onclick="toggleChat()">🤖</button>
+
+<div class="chatbox" id="chatbox">
+
+<div class="messages" id="msgs"></div>
+
+<input id="msg">
+<button onclick="sendMsg()">Send</button>
+
+</div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
